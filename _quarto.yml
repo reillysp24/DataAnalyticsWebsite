@@ -9,8 +9,10 @@ website:
       - href: index.qmd
         text: Home
       - about.qmd
-      - Project1.qmd
-      - Project2.qmd
+      - href: crime-and-poverty.qmd
+        text: STAT515 Mid Project
+      - href: power.qmd
+        text: STAT515 Final Project
 
 format:
   html:
@@ -22,3 +24,5 @@ format:
 
 editor: visual
 
+bibliography: references.bib
+csl: https://www.zotero.org/styles/ieee
