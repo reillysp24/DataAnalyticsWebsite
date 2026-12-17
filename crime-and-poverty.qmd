@@ -1,12 +1,13 @@
 ---
 title: "Possible Relationship Between Poverty & Crime in Dillon County South Carolina"
+subtitle: "Project Grade: 99% (A)"
 date: 2025-09-25
 categories: [Data Viz]
 repo-url: https://github.com/jonathanwilsonami/stat-515
 format: html
 authors: 
-  - "Jonathan Wilson"
   - "Sean Reilly"
+  - "Jonathan Wilson"
 ---
 
 **Summary:** Data Visualization Redesign Project.

@@ -1,5 +1,6 @@
 ---
 title: "Identifying High-Demand Utilities in Virginia: Statistical Learning and National Comparative Analysis in the Era of Data Centers"
+subtitle: "Project Grade: 97.5% (A)"
 date: 2025-12-10
 categories: [Data Centers, Power Grid]
 repo-url: https://github.com/jonathanwilsonami/stat-515
@@ -9,8 +10,10 @@ format:
     math:
       eq-prefix: "Model"
 authors: 
-  - "Jonathan Wilson"
   - "Sean Reilly"
+  - "Jonathan Wilson"
+grade: 
+  - "97.5/100 (A)"
 ---
 
 ## Abstract
