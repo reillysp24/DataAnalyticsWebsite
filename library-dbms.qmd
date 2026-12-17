@@ -1,0 +1,70 @@
+---
+title: "Public Library Database Management System (DBMS)"
+subtitle: "Project Grade: 100% (A)"
+date: 2026-12-14
+categories: [SQL, PostgreSQL, Database Management]
+format: html
+author: "Sean Reilly"
+---
+
+## Project Overview
+
+The objective of this project is to design and implement a database management system for a public library. The system will help the library staff manage their resources, including books, magazines, digital media, and other materials. Additionally, it will provide efficient access to library members’ information and facilitate borrowing and tracking of library materials. The library management system will ensure data integrity and minimize redundancy for both library staff and members.
+
+The project progresses from database design to SQL implementation and querying, followed by proposals for extended functionality.
+
+## Stage 1: Database Design
+
+The first stage of the project focuses on the database design. This stage defines the scope of the project and identifies the entities and their relationships, develops an Entity-Relationship (ER) model to represent the database schema, and maps the ER diagram to relational schema.
+
+[Open PDF in a new tab](pdfs/CS504%20Project%20Stage%201%20Report.pdf){target="_blank" rel="noopener"}
+
+```{=html}
+<iframe src="pdfs/CS504%20Project%20Stage%201%20Report.pdf" title="Stage 1 Report: Database Design" width="100%" height="800" loading="lazy" style="border: 1px solid #888; border-radius: 4px;"></iframe>
+```
+
+
+## Stage 2: Database Implementation & Querying
+
+The second stage of the project focuses on implementing the database, performing queries, and managing the data effectively. This stage involves choosing and installing an appropriate Database Management System (DBMS), implementing the database schema using SQL, populating the database with sample data, and demonstrating database querying and manipulation through SQL.
+
+Important Notes: 
+
+  - To maintain uniform data usage, our class chose one single design as the final schema for the database (not the exact same design as in Stage 1).
+  - PostgreSQL 18 using pgAdmin 4 was the chosen DBMS.
+  - Supplied sample data was imported.
+
+[Open PDF in a new tab](pdfs/CS504%20Project%20Stage%202%20REPORT.pdf){target="_blank" rel="noopener"}
+
+```{=html}
+<iframe src="pdfs/CS504%20Project%20Stage%202%20REPORT.pdf" title="Stage 2 Report: Database Implementation &amp; Querying" width="100%" height="800" loading="lazy" style="border: 1px solid #888; border-radius: 4px;"></iframe>
+```
+
+
+## Stage 2 Code: SQL Implementation
+
+The accompanying SQL code contains the table definitions, data import commands, and queries used in Stage 2.
+
+[Open PDF in a new tab](pdfs/CS504%20Project%20Stage%202%20CODE.pdf){target="_blank" rel="noopener"}
+
+```{=html}
+<iframe src="pdfs/CS504%20Project%20Stage%202%20CODE.pdf" title="Stage 2 Code: SQL Implementation" width="100%" height="800" loading="lazy" style="border: 1px solid #888; border-radius: 4px;"></iframe>
+```
+
+
+## Stage 3: Extended Features
+
+The third and final stage of the project focuses on the proposals for extended database features. This stage involves analyzing and explaining how to extend the current database system to
+support two new key features:
+
+1. Overdue Alerts
+2. Membership Deactivation and Reactivation Based on Overdue Behavior
+
+Explanations consider both conceptual design and technical implementation, as well as address any necessary changes to database tables and triggers while considering data integrity and automation.
+
+[Open PDF in a new tab](pdfs/CS504%20Project%20Stage%203%20Report.pdf){target="_blank" rel="noopener"}
+
+```{=html}
+<iframe src="pdfs/CS504%20Project%20Stage%203%20Report.pdf" title="Stage 3 Report: Extended Features" width="100%" height="800" loading="lazy" style="border: 1px solid #888; border-radius: 4px;"></iframe>
+```
+

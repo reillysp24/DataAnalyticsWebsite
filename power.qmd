@@ -12,8 +12,6 @@ format:
 authors: 
   - "Sean Reilly"
   - "Jonathan Wilson"
-grade: 
-  - "97.5/100 (A)"
 ---
 
 ## Abstract

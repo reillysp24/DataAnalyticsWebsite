@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources: 
+    - "pdfs/*.pdf"
 
 website:
   title: "Sean Reilly's Data Analytics Website"
@@ -13,6 +15,8 @@ website:
         text: STAT515 Mid Project
       - href: power.qmd
         text: STAT515 Final Project
+      - href: library-dbms.qmd
+        text: CS504 Final Project
 
 format:
   html:
