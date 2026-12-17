@@ -24,7 +24,7 @@ The first stage of the project focuses on the database design. This stage define
 ```
 
 
-## Stage 2: Database Implementation & Querying
+## Stage 2: Database Implementation & Querying and Manipulation
 
 The second stage of the project focuses on implementing the database, performing queries, and managing the data effectively. This stage involves choosing and installing an appropriate Database Management System (DBMS), implementing the database schema using SQL, populating the database with sample data, and demonstrating database querying and manipulation through SQL.
 
@@ -52,7 +52,7 @@ The accompanying SQL code contains the table definitions, data import commands, 
 ```
 
 
-## Stage 3: Extended Features
+## Stage 3: Design of Extended Features
 
 The third and final stage of the project focuses on the proposals for extended database features. This stage involves analyzing and explaining how to extend the current database system to
 support two new key features:
